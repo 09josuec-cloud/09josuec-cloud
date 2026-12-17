@@ -1,21 +1,30 @@
-## Hi, I'm Josue Castro
+# Hi, I'm Josue Castro
 
-IT support and systems administration engineer in the Bay Area with 4+ years of experience at Meta and Astound Broadband. I support Mac and Windows users, manage identity and devices, and build small tools that automate everyday work.
+IT Support Engineer in the Bay Area with 4+ years supporting enterprise environments at Meta and Astound Broadband. I manage Windows and Mac fleets, identity and access, and onboarding for about 1,500 employees, and I build small tools that automate the repetitive parts of IT work.
 
-### What I work with
+[LinkedIn](https://www.linkedin.com/in/josuecastro09)
 
-* **Endpoints:** macOS and Windows support, JAMF, Intune
-* **Identity and access:** Active Directory, Google Workspace, IAM
-* **Scripting and automation:** PowerShell, Bash, SQL, AI workflow automation
-* **Web and cloud:** React, Next.js, Vercel, Supabase, PostgreSQL, Anthropic API
+## What I work with
 
-### Projects
+- **Endpoints:** Windows and macOS, Microsoft Intune, Jamf, CrowdStrike, BitLocker, FileVault
+- **Identity and access:** Active Directory, Azure, Okta, Google Workspace, SSO, MFA
+- **Scripting and data:** PowerShell, Bash, SQL
+- **IT tools:** ServiceNow, BeyondTrust, Zoom, Slack
 
-| Project | What it does | Built with |
-|---|---|---|
-| [whoami](https://github.com/09josuec-cloud/whoami) | Personal life dashboard with budget, calendar, journal, and notes, plus an AI assistant, a scheduled daily AI email digest, Google Calendar sync, and two factor auth | Next.js, PostgreSQL, Prisma, Vercel Cron, Anthropic API |
-| [nutrition-os](https://github.com/09josuec-cloud/nutrition-os) | Nutrition tracker where an AI coach turns plain text, voice, or a food photo into logged macros, with daily nudges and trend charts | React, Vite, Vercel serverless, Anthropic API |
-| [barber-tracker](https://github.com/09josuec-cloud/barber-tracker) | Phone friendly income tracker for a barber with daily, weekly, and monthly totals and offline sync | HTML, JavaScript, Supabase |
-| [mac-network-security-audit](https://github.com/09josuec-cloud/mac-network-security-audit) | Read only Bash scripts that audit a home network and Mac for WiFi, open port, and service weaknesses | Bash, nmap, macOS tools |
+## How I build
 
-I build these to learn and to make my own life easier. Each repo has a README that explains what it automates and how it is built.
+I build with AI assisted development (Claude). I define the problem, design how the tool should work, direct the build, deploy it, and debug it when it breaks. Every project below runs, and each README explains what it does and how it is built.
+
+## Projects
+
+| Project | Why I built it | What it shows |
+| --- | --- | --- |
+| [mac-network-security-audit](https://github.com/09josuec-cloud/mac-network-security-audit) | Check my Mac and home network for weak WiFi encryption, exposed router services, open ports, and risky sharing settings, without changing anything | Bash, nmap, macOS networking and firewall, security hardening |
+| [whoami](https://github.com/09josuec-cloud/whoami) | One dashboard for budget, calendar, notes, and habits, with a daily AI email digest and an assistant that creates events and reminders from plain English | OAuth, two factor auth, rate limiting, audit logs, secrets kept in environment variables, scheduled jobs, PostgreSQL |
+| [nutrition-os](https://github.com/09josuec-cloud/nutrition-os) | Log meals from text, voice, or a photo and track macros and hydration with an AI coach | React, serverless functions, Anthropic API, Vercel deploys |
+| [barber-tracker](https://github.com/09josuec-cloud/barber-tracker) | Let a barber track daily, weekly, and monthly income from a phone, even offline | HTML, JavaScript, Supabase, offline sync |
+
+## Automation at work
+
+- Built an AI tool at Meta that writes compliant case notes. Team wide AI assisted cases grew from 4 to 560 per month within 5 months.
+- Wrote SQL checks that flagged 48 mismatches between the ticketing and asset systems.
