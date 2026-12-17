@@ -23,10 +23,8 @@ I build with AI assisted development (Claude). I define the problem, design how 
 | [mac-network-security-audit](https://github.com/09josuec-cloud/mac-network-security-audit) | Check my Mac and home network for weak WiFi encryption, exposed router services, open ports, and risky sharing settings, without changing anything | Bash, nmap, macOS networking and firewall, security hardening |
 | [whoami](https://github.com/09josuec-cloud/whoami) | One dashboard for budget, calendar, notes, and habits, with a daily AI email digest and an assistant that creates events and reminders from plain English | OAuth, two factor auth, rate limiting, audit logs, secrets kept in environment variables, scheduled jobs, PostgreSQL |
 | [nutrition-os](https://github.com/09josuec-cloud/nutrition-os) | Log meals from text, voice, or a photo and track macros and hydration with an AI coach | React, serverless functions, Anthropic API, Vercel deploys |
-| [barber-tracker](https://github.com/09josuec-cloud/barber-tracker) | Let a barber track daily, weekly, and monthly income from a phone, even offline | HTML, JavaScript, Supabase, offline sync |
 
 ## Automation at work
 
 - Built an AI tool at Meta that writes compliant case notes. Team wide AI assisted cases grew from 4 to 560 per month within 5 months.
 - Wrote SQL checks that flagged 48 mismatches between the ticketing and asset systems.
-
